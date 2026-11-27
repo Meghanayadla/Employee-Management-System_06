@@ -1,0 +1,23 @@
+
+# Node.js
+ems-frontend/node_modules/
+ems-frontend/dist/
+
+# Java / Maven
+ems-backend/target/
+
+# IDE files
+**/.idea/
+**/.vscode/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
